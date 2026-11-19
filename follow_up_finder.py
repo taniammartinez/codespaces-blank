@@ -81,6 +81,7 @@ print("List made on:", TODAY)
 print("Contacts per stage:")
 for stage, number in counts.items():
     print(" ", stage, number)
+print("Total contacts counted:", sum(counts.values()))
 print("Skipped, no stage:", skipped)
 print("Possible duplicates to check in GHL:", duplicates)
 print("Due for a follow-up (7 or more days since the last touch), oldest first:")
