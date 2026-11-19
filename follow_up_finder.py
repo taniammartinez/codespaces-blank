@@ -77,6 +77,7 @@ with open(FILE, newline="") as f:
 # One call per run, above the part that prints the results.
 holidays = get_holidays(2026)
 # this shows my counts, the repeats to check, and who is due, oldest first
+print("List made on:", TODAY)
 print("Contacts per stage:")
 for stage, number in counts.items():
     print(" ", stage, number)
